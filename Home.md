@@ -1,3 +1,5 @@
+
+[Dynamicad.txt.txt](https://github.com/user-attachments/files/16144871/Dynamicad.txt.txt)
 ### home address: Road 6, House No.32, Block C, Banasree, Rampura, Dhaka-1219
 ### Contact address: ashraful.arifin@yahoo.com
 ### Contact Cell No. +8801715116985
